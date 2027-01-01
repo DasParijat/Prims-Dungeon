@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3 uid="uid://cj8dmv7hgei8t"]
+[gd_scene format=3 uid="uid://cj8dmv7hgei8t"]
 
-[ext_resource type="Script" path="res://Tests/dungeon_tests.gd" id="1_741qb"]
+[ext_resource type="Script" uid="uid://btsgobsdtngus" path="res://Tests/dungeon_tests.gd" id="1_741qb"]
 
-[node name="TestRunner" type="Node"]
+[node name="TestRunner" type="Node" unique_id=804939788]
 
-[node name="TestDungeon" type="Node" parent="."]
+[node name="TestDungeon" type="Node" parent="." unique_id=913005303]
 script = ExtResource("1_741qb")

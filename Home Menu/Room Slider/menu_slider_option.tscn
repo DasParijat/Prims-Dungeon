@@ -1,6 +1,6 @@
-[gd_scene load_steps=5 format=3 uid="uid://texi0kd634p6"]
+[gd_scene format=3 uid="uid://texi0kd634p6"]
 
-[ext_resource type="Script" path="res://Home Menu/Room Slider/menu_slider_option.gd" id="1_k3ed5"]
+[ext_resource type="Script" uid="uid://bg4kl0vn4achw" path="res://Home Menu/Room Slider/menu_slider_option.gd" id="1_k3ed5"]
 [ext_resource type="FontFile" uid="uid://dsgpaw3wbslsg" path="res://Assets/Fonts/bodoni-mt-regular.ttf" id="2_54uvo"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_j0p76"]
@@ -17,20 +17,20 @@ shadow_size = 5
 shadow_color = Color(0, 0, 0, 0.3)
 shadow_offset = Vector2(5.215, 4.86)
 
-[node name="menu_slider_option" type="VBoxContainer"]
+[node name="menu_slider_option" type="VBoxContainer" unique_id=459926081]
 script = ExtResource("1_k3ed5")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="."]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1999595306]
 layout_mode = 2
 alignment = 1
 
-[node name="Slider Name" type="Label" parent="HBoxContainer"]
+[node name="Slider Name" type="Label" parent="HBoxContainer" unique_id=1259638537]
 layout_mode = 2
 text = "Room Number - "
 label_settings = SubResource("LabelSettings_j0p76")
 horizontal_alignment = 1
 
-[node name="Slider Value" type="Label" parent="HBoxContainer"]
+[node name="Slider Value" type="Label" parent="HBoxContainer" unique_id=730303595]
 layout_mode = 2
 text = "0"
 label_settings = SubResource("LabelSettings_j3uqf")
