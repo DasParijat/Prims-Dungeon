@@ -55,6 +55,7 @@ layout_mode = 2
 tooltip_text = "Toggle minimap"
 theme = ExtResource("2_04br8")
 toggle_mode = true
+button_pressed = true
 icon = ExtResource("7_c12kw")
 icon_alignment = 1
 
